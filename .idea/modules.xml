@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/../../../projetos prog 2/Movie_Theater_Box_Office/Movie_Theater_Box_Office.iml" filepath="$PROJECT_DIR$/../../../projetos prog 2/Movie_Theater_Box_Office/Movie_Theater_Box_Office.iml" />
+      <module fileurl="file://$USER_HOME$/projetos prog 2/Movie_Theater_Box_Office/Movie_Theater_Box_Office.iml" filepath="$USER_HOME$/projetos prog 2/Movie_Theater_Box_Office/Movie_Theater_Box_Office.iml" />
       <module fileurl="file://$PROJECT_DIR$/aula_Programacao2/aula_Programacao2.iml" filepath="$PROJECT_DIR$/aula_Programacao2/aula_Programacao2.iml" />
       <module fileurl="file://$PROJECT_DIR$/curso udemy.iml" filepath="$PROJECT_DIR$/curso udemy.iml" />
       <module fileurl="file://$PROJECT_DIR$/ex_Fix_Emcap/ex_Fix_Emcap.iml" filepath="$PROJECT_DIR$/ex_Fix_Emcap/ex_Fix_Emcap.iml" />
@@ -11,6 +11,8 @@
       <module fileurl="file://$PROJECT_DIR$/ex_Fix_POO2/ex_Fix_POO2.iml" filepath="$PROJECT_DIR$/ex_Fix_POO2/ex_Fix_POO2.iml" />
       <module fileurl="file://$PROJECT_DIR$/ex_Fix_POO1/ex_Fix_POO3/ex_Fix_POO3.iml" filepath="$PROJECT_DIR$/ex_Fix_POO1/ex_Fix_POO3/ex_Fix_POO3.iml" />
       <module fileurl="file://$PROJECT_DIR$/ex_Fix_POO_3/ex_Fix_POO_3.iml" filepath="$PROJECT_DIR$/ex_Fix_POO_3/ex_Fix_POO_3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ex_Fix_Vet_1/ex_Fix_Vet_1.iml" filepath="$PROJECT_DIR$/ex_Fix_Vet_1/ex_Fix_Vet_1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ex_Fix_Vet_2/ex_Fix_Vet_2.iml" filepath="$PROJECT_DIR$/ex_Fix_Vet_2/ex_Fix_Vet_2.iml" />
     </modules>
   </component>
 </project>
